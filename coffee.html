@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bean House coffee shop - Coffee">
+  <title>Coffee | Bean House</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Bean House</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav id="menu"><a href="index.html">Home</a><a href="coffee.html" class="active" aria-current="page">Coffee</a><a href="desserts.html">Desserts</a><a href="services.html">Services</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="signin.html">Sign In</a><a href="signup.html">Sign Up</a></nav>
+  </header>
+  <main>
+<h1>Coffee</h1><p>Every cup is prepared when you order it.</p><div class="grid"><article class="card"><img src="images/espresso.jpg" alt="Espresso"><h3>Espresso</h3><p>A short, strong shot with a rich crema.</p><p class="price">45 EGP</p><button class="add" data-item="Espresso">Add to order</button></article><article class="card"><img src="images/latte.jpg" alt="Latte"><h3>Latte</h3><p>Espresso with steamed milk and light foam.</p><p class="price">75 EGP</p><button class="add" data-item="Latte">Add to order</button></article><article class="card"><img src="images/iced.jpg" alt="Iced Coffee"><h3>Iced Coffee</h3><p>Chilled coffee over ice for warm days.</p><p class="price">70 EGP</p><button class="add" data-item="Iced Coffee">Add to order</button></article></div><section class="order" aria-live="polite"><h2>Your order</h2><p><span id="count">0</span> item(s), total <span id="total">0</span> EGP</p><button id="clear">Clear order</button></section>
+  </main>
+  <footer><p>&copy; <span id="year"></span> Bean House. Student project.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

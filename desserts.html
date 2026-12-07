@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bean House coffee shop - Desserts">
+  <title>Desserts | Bean House</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Bean House</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav id="menu"><a href="index.html">Home</a><a href="coffee.html">Coffee</a><a href="desserts.html" class="active" aria-current="page">Desserts</a><a href="services.html">Services</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="signin.html">Sign In</a><a href="signup.html">Sign Up</a></nav>
+  </header>
+  <main>
+<h1>Desserts</h1><p>Simple bakes that pair well with coffee.</p><div class="grid"><article class="card"><img src="images/cake.jpg" alt="Chocolate Cake"><h3>Chocolate Cake</h3><p>A soft slice with cream filling.</p><p class="price">90 EGP</p><button class="add" data-item="Chocolate Cake">Add to order</button></article><article class="card"><img src="images/cookie.jpg" alt="Chocolate Chip Cookie"><h3>Chocolate Chip Cookie</h3><p>Crisp edges and a chewy centre.</p><p class="price">35 EGP</p><button class="add" data-item="Chocolate Chip Cookie">Add to order</button></article><article class="card"><img src="images/croissant.jpg" alt="Butter Croissant"><h3>Butter Croissant</h3><p>Flaky, golden and buttery.</p><p class="price">55 EGP</p><button class="add" data-item="Butter Croissant">Add to order</button></article></div><section class="order" aria-live="polite"><h2>Your order</h2><p><span id="count">0</span> item(s), total <span id="total">0</span> EGP</p><button id="clear">Clear order</button></section>
+  </main>
+  <footer><p>&copy; <span id="year"></span> Bean House. Student project.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

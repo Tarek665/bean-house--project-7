@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bean House coffee shop - Sign In">
+  <title>Sign In | Bean House</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Bean House</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav id="menu"><a href="index.html">Home</a><a href="coffee.html">Coffee</a><a href="desserts.html">Desserts</a><a href="services.html">Services</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="signin.html" class="active" aria-current="page">Sign In</a><a href="signup.html">Sign Up</a></nav>
+  </header>
+  <main>
+<h1>Sign In</h1><form id="signinForm" class="box"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"><label for="password">Password</label><input id="password" name="password" type="password" required autocomplete="current-password"><button class="btn" type="submit">Sign in</button><p class="msg" role="status"></p><p>New here? <a href="signup.html">Create an account</a></p></form>
+  </main>
+  <footer><p>&copy; <span id="year"></span> Bean House. Student project.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
